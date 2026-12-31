@@ -312,7 +312,7 @@ export class BoxDrive {
         await execAsync(`xdg-open "${localPath}"`);
       }
     } catch (error) {
-      throw new Error(`Failed to open ${localPath}: ${error}`);
+      throw new Error(`Failed to open ${localPath}: ${error}`, { cause: error });
     }
   }
 }
